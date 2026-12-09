@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mikael Ari Wibisono — Portfolio</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="stage">
+    <!-- Closed Book / Main Menu View -->
+    <section id="book-cover" class="book-cover is-active" aria-label="Portfolio Main Menu">
+      <div class="book-spine" aria-hidden="true"></div>
+      <div class="cover-content">
+        <header class="cover-header">
+          <p class="cover-label">Curriculum Vitae &amp; Portfolio</p>
+          <h1>Mikael Ari Wibisono</h1>
+          <p class="cover-subtitle">Professional Translator &bull; English Language Educator</p>
+        </header>
+
+        <nav class="cover-menu" aria-label="Portfolio Sections">
+          <p class="menu-heading">Table of Contents</p>
+          <ol class="menu-list">
+            <li>
+              <button class="menu-btn" data-section="personal-profile">
+                <span class="menu-num">01</span>
+                <span class="menu-title">Personal Profile</span>
+                <span class="menu-arrow" aria-hidden="true">&rarr;</span>
+              </button>
+            </li>
+            <li>
+              <button class="menu-btn" data-section="education">
+                <span class="menu-num">02</span>
+                <span class="menu-title">Education</span>
+                <span class="menu-arrow" aria-hidden="true">&rarr;</span>
+              </button>
+            </li>
+            <li>
+              <button class="menu-btn" data-section="professional-expertise">
+                <span class="menu-num">03</span>
+                <span class="menu-title">Professional Expertise</span>
+                <span class="menu-arrow" aria-hidden="true">&rarr;</span>
+              </button>
+            </li>
+            <li>
+              <button class="menu-btn" data-section="translations-specialties">
+                <span class="menu-num">04</span>
+                <span class="menu-title">Translations Specialties</span>
+                <span class="menu-arrow" aria-hidden="true">&rarr;</span>
+              </button>
+            </li>
+            <li>
+              <button class="menu-btn" data-section="core-expertise">
+                <span class="menu-num">05</span>
+                <span class="menu-title">Core Area of Expertise</span>
+                <span class="menu-arrow" aria-hidden="true">&rarr;</span>
+              </button>
+            </li>
+          </ol>
+        </nav>
+
+        <footer class="cover-footer">
+          <span>Select a chapter to open the book</span>
+        </footer>
+      </div>
+    </section>
+
+    <!-- Open Book Spread View -->
+    <section id="book-open" class="book-open" aria-label="Open Portfolio Book" hidden>
+      <div class="book-toolbar">
+        <button id="back-to-cover" class="toolbar-btn" type="button">
+          &larr; Close Book (Main Menu)
+        </button>
+        <div class="chapter-pills" role="navigation" aria-label="Quick Chapter Switch">
+          <button class="pill-btn" data-section="personal-profile">Personal Profile</button>
+          <button class="pill-btn" data-section="education">Education</button>
+          <button class="pill-btn" data-section="professional-expertise">Professional Expertise</button>
+          <button class="pill-btn" data-section="translations-specialties">Translations Specialties</button>
+          <button class="pill-btn" data-section="core-expertise">Core Area of Expertise</button>
+        </div>
+      </div>
+
+      <div class="book-spread" id="book-spread">
+        <article class="page page-left" id="page-left" tabindex="0"></article>
+        <div class="book-gutter" aria-hidden="true"></div>
+        <article class="page page-right" id="page-right" tabindex="0"></article>
+      </div>
+
+      <div class="book-controls">
+        <button id="prev-chapter" class="nav-btn" type="button">&larr; Previous Section</button>
+        <span id="chapter-indicator" class="chapter-indicator"></span>
+        <button id="next-chapter" class="nav-btn" type="button">Next Section &rarr;</button>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
